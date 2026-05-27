@@ -1,0 +1,22 @@
+spring:
+  application:
+    name: spring-redis-cache
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/redis
+    username: root
+    password: Teja@123
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    database-platform: org.hibernate.dialect.MySQLDialect
+
+  data:
+    redis:
+      host: localhost
+      port: 6379
+
+server:
+  port: 8081
